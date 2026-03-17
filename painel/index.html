@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard RR Multiloja</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar glassmorphism-dark">
+            <div class="sidebar-header">
+                <img src="../img/logo.png" alt="Logo" class="sidebar-logo">
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-target="tab-inicio"><i class="fas fa-home"></i> Início</a>
+                <a href="#" class="nav-item" data-target="tab-textos"><i class="fas fa-font"></i> Textos Principais</a>
+                <a href="#" class="nav-item" data-target="tab-hero"><i class="fas fa-image"></i> Imagem de Capa</a>
+                <a href="#" class="nav-item" data-target="tab-ofertas"><i class="fas fa-tags"></i> Ofertas da Semana</a>
+                <a href="#" class="nav-item" data-target="tab-usuarios"><i class="fas fa-users-cog"></i> Usuários</a>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn-logout"><i class="fas fa-sign-out-alt"></i> Sair do Painel</button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="topbar">
+                <h2>Painel de Gerenciamento</h2>
+                <div class="user-info">
+                    <span>RR Multiloja</span>
+                    <div class="avatar"><i class="fas fa-user-shield"></i></div>
+                </div>
+            </header>
+
+            <div class="content-body">
+
+                <!-- TAB: Início -->
+                <section id="tab-inicio" class="tab-content active">
+                    <div class="welcome-card glassmorphism">
+                        <h3>Bem-vindo ao Painel RR Multiloja</h3>
+                        <p>Aqui você pode gerenciar o conteúdo que aparece na primeira página do site (Landing Page) em
+                            tempo real.</p>
+                        <br>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <i class="fas fa-h1"></i>
+                                <div>
+                                    <h4>Textos</h4>
+                                    <span>2 Ativos</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fas fa-images"></i>
+                                <div>
+                                    <h4>Imagens</h4>
+                                    <span>Background</span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fas fa-box-open"></i>
+                                <div>
+                                    <h4>Ofertas</h4>
+                                    <span id="statOfertasCount">6 Cadastradas</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="preview-container" style="margin-top: 2rem;">
+                            <h4><i class="fas fa-eye"></i> Visualização do Site em Tempo Real</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Veja como sua
+                                Landing Page está aparecendo neste momento.</p>
+                            <div
+                                style="border: 4px solid var(--secondary); border-radius: 12px; overflow: hidden; height: 500px; position: relative;">
+                                <div style="background: var(--secondary); padding: 8px 15px; display: flex; gap: 8px;">
+                                    <span
+                                        style="width: 12px; height: 12px; background: #ff5f56; border-radius: 50%;"></span>
+                                    <span
+                                        style="width: 12px; height: 12px; background: #ffbd2e; border-radius: 50%;"></span>
+                                    <span
+                                        style="width: 12px; height: 12px; background: #27c93f; border-radius: 50%;"></span>
+                                </div>
+                                <iframe id="sitePreview" src="../index.html"
+                                    style="width: 100%; height: calc(100% - 28px); border: none; background: #fff;"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB: Textos -->
+                <section id="tab-textos" class="tab-content">
+                    <div class="panel-card glassmorphism">
+                        <div class="card-header">
+                            <h3><i class="fas fa-font"></i> Textos Principais</h3>
+                            <p>Os textos que aparecem logo quando o cliente abre o site.</p>
+                        </div>
+                        <form id="textsForm">
+                            <div class="form-group">
+                                <label>Título Principal (Destaca uma palavra com SPAN para a cor azul)</label>
+                                <textarea id="inputHeroTitle" rows="2" class="form-control"
+                                    placeholder="Ex: Sua Obra Merece o <span>Melhor</span>">Sua Obra Merece o <span>Melhor</span></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>Subtítulo</label>
+                                <textarea id="inputHeroSubtitle" rows="3" class="form-control"
+                                    placeholder="Descrição abaixo do título...">Materiais elétricos, hidráulicos, iluminação e ferramentas de alta qualidade para profissionais e consumidores exigentes em Cianorte.</textarea>
+                            </div>
+                            <button type="submit" class="btn-primary"><i class="fas fa-save"></i> Salvar Textos</button>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- TAB: Imagem de Capa -->
+                <section id="tab-hero" class="tab-content">
+                    <div class="panel-card glassmorphism">
+                        <div class="card-header">
+                            <h3><i class="fas fa-image"></i> Imagem de Capa</h3>
+                            <p>Altere o fundo principal da Landing Page.</p>
+                        </div>
+                        <form id="heroImageForm">
+                            <div class="form-group">
+                                <label>URL da Imagem (Link direto da foto ou caminho local ex: img/nova_bg.jpg)</label>
+                                <input type="text" id="inputHeroImage" class="form-control" value="img/bg.jpg"
+                                    placeholder="https://exemplo.com/foto.jpg">
+                                <div style="margin-top: 15px; display: flex; align-items: center; gap: 10px;">
+                                    <span style="font-size: 0.9rem; color: var(--text-muted);"><i
+                                            class="fas fa-upload"></i> Ou envie do seu dispositivo:</span>
+                                    <input type="file" id="heroImageUpload" accept="image/*" style="font-size: 0.9rem;">
+                                </div>
+                            </div>
+                            <div class="img-preview-container"
+                                style="margin-top: 1rem; border-radius: 12px; overflow: hidden; height: 200px; border: 2px dashed rgba(0,0,0,0.1);">
+                                <img id="heroImagePreview" src="../img/bg.jpg" alt="Preview Capa"
+                                    style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
+                            <button type="submit" class="btn-primary" style="margin-top: 1.5rem;"><i
+                                    class="fas fa-save"></i> Salvar Imagem</button>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- TAB: Ofertas -->
+                <section id="tab-ofertas" class="tab-content">
+                    <div class="panel-card glassmorphism">
+                        <div class="card-header"
+                            style="display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                                <h3><i class="fas fa-tags"></i> Ofertas da Semana</h3>
+                                <p>Gerencie os produtos exibidos no carrossel.</p>
+                            </div>
+                            <button id="addOfferBtn" class="btn-secondary"
+                                style="color: var(--primary); border-color: var(--primary); padding: 8px 16px;"><i
+                                    class="fas fa-plus"></i> Nova Oferta</button>
+                        </div>
+
+                        <!-- List of current offers generated by JS -->
+                        <div class="offers-list" id="offersListContainer">
+                            <!-- Offers rendered here -->
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB: Usuários -->
+                <section id="tab-usuarios" class="tab-content">
+                    <div class="panel-card glassmorphism">
+                        <div class="card-header"
+                            style="display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                                <h3><i class="fas fa-users-cog"></i> Gestão de Usuários</h3>
+                                <p>Cadastre quem pode acessar e modificar este painel.</p>
+                            </div>
+                            <button id="addUserBtn" class="btn-secondary"
+                                style="color: var(--primary); border-color: var(--primary); padding: 8px 16px;"><i
+                                    class="fas fa-plus"></i> Novo Usuário</button>
+                        </div>
+
+                        <div class="offers-list" id="usersListContainer">
+                            <!-- Users rendered here -->
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal to Add/Edit Offer -->
+    <div id="offerModal" class="modal">
+        <div class="modal-content glassmorphism" style="max-width: 600px;">
+            <span class="close-modal close-offer-modal">&times;</span>
+            <h3 id="offerModalTitle" style="margin-bottom: 1.5rem;">Adicionar Oferta</h3>
+            <form id="offerForm">
+                <input type="hidden" id="offerId">
+                <div class="form-group">
+                    <label>Imagem da Oferta (Caminho ou Link)</label>
+                    <input type="text" id="offerImage" class="form-control" required
+                        placeholder="ex: img/1.png ou https://...">
+                    <div style="margin-top: 10px; display: flex; align-items: center; gap: 10px;">
+                        <span style="font-size: 0.9rem; color: var(--text-muted);"><i class="fas fa-upload"></i> Ou
+                            envie:</span>
+                        <input type="file" id="offerImageUpload" accept="image/*" style="font-size: 0.9rem;">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Título Curto</label>
+                    <input type="text" id="offerTitle" class="form-control" required placeholder="Ex: Furadeira Bosch">
+                </div>
+                <div class="form-group">
+                    <label>Descrição Detalhada do Produto</label>
+                    <textarea id="offerDesc" class="form-control" rows="2" required
+                        placeholder="Ex: FURADEIRA IMP GSB 450 RE 450W 127V..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Bloco de Preço (Suporta Tag HTML &lt;strong&gt; e &lt;br&gt;)</label>
+                    <textarea id="offerPrice" class="form-control" rows="3" required
+                        placeholder="Ex: Por Apenas<br><strong>3X de R$ 45,30</strong><br>ou R$ 135,90 à vista"></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;"><i class="fas fa-check"></i> Salvar
+                    Oferta na Tabela</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal to Add User -->
+    <div id="userModal" class="modal">
+        <div class="modal-content glassmorphism" style="max-width: 450px;">
+            <span class="close-modal close-user-modal">&times;</span>
+            <h3 style="margin-bottom: 1.5rem;"><i class="fas fa-user-plus"></i> Novo Usuário</h3>
+            <form id="userForm">
+                <div class="form-group">
+                    <label>Nome de Usuário (Login)</label>
+                    <input type="text" id="newUsername" class="form-control" required placeholder="Ex: joao.vendas">
+                </div>
+                <div class="form-group">
+                    <label>Senha de Acesso</label>
+                    <input type="password" id="newUserPassword" class="form-control" required
+                        placeholder="Mínimo 6 caracteres">
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;"><i
+                        class="fas fa-check"></i> Cadastrar Usuário</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore-compat.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

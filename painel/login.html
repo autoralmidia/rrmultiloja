@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel RR Multiloja | Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-body">
+
+    <div class="login-container glassmorphism">
+        <div class="login-header">
+            <img src="../img/logo.png" alt="RR Multiloja Logo" class="login-logo">
+            <h2>Gestão do Site</h2>
+            <p>Acesse com suas credenciais para gerenciar a vitrine de ofertas, banners e textos da página principal.
+            </p>
+        </div>
+
+        <form id="loginForm" class="login-form">
+            <div class="form-group">
+                <label for="username"><i class="fas fa-user"></i> Usuário</label>
+                <input type="text" id="username" placeholder="Digite seu usuário" required>
+            </div>
+            <div class="form-group">
+                <label for="password"><i class="fas fa-lock"></i> Senha</label>
+                <input type="password" id="password" placeholder="Sua senha de acesso" required>
+            </div>
+
+            <div id="loginError" class="error-msg" style="display: none;">
+                <i class="fas fa-exclamation-circle"></i> Usuário ou senha incorretos.
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1.5rem; justify-content: center;">
+                Acessar Painel <i class="fas fa-sign-in-alt" style="margin-left: 10px;"></i>
+            </button>
+        </form>
+
+        <div class="login-footer">
+            <a href="../index.html"><i class="fas fa-arrow-left"></i> Voltar para o site</a>
+        </div>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore-compat.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

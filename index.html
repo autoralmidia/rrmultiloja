@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RR Multiloja | Materiais Elétricos, Hidráulicos e Ferramentas</title>
+    <meta name="description"
+        content="A RR Multiloja oferece qualidade em materiais elétricos, hidráulicos, iluminação e ferramentas em Cianorte, PR.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo-link">
+                <img src="img/logo.png" alt="RR Multiloja Logo" class="logo">
+            </a>
+            <nav class="nav">
+                <a href="#ofertas">Ofertas</a>
+                <a href="#" class="open-parceiro-modal">Quero ser Eletricista Parceiro</a>
+                <a href="#atualizacoes">Atualizações</a>
+                <a href="#avaliacoes">Avaliações</a>
+                <a href="#" class="btn-primary open-contato-modal">Fale Conosco</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="dyn-hero-section" class="hero" style="background-image: url('img/bg.jpg');">
+        <div class="container hero-content">
+            <div class="hero-text reveal">
+                <h1 id="dyn-hero-title">Sua Obra Merece o <span>Melhor</span></h1>
+                <p id="dyn-hero-subtitle">Materiais elétricos, hidráulicos, iluminação e ferramentas de alta qualidade
+                    para profissionais e
+                    consumidores exigentes em Cianorte.</p>
+                <div class="hero-buttons">
+                    <a href="#ofertas" class="btn-primary">Ver Ofertas</a>
+                    <a href="#" class="btn-secondary open-contato-modal">Fale com um Vendedor</a>
+                </div>
+            </div>
+    </section>
+
+    <!-- Ofertas da Semana Section -->
+    <section id="ofertas" class="section ofertas-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Ofertas da Semana</h2>
+                <p>Aproveite os melhores preços em produtos selecionados.</p>
+            </div>
+            <div class="slider-wrapper reveal">
+                <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-container">
+                    <div class="slider-track" id="ofertas-slider">
+                        <!-- Offers will be injected here dynamically by script.js -->
+                    </div>
+                </div>
+                <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos Section -->
+    <section id="produtos" class="section produtos-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>O Que Oferecemos</h2>
+                <p>Trabalhamos com marcas reconhecidas no mercado e ofertas especiais.</p>
+            </div>
+            <div class="grid cards-grid">
+                <!-- Card 1 -->
+                <div class="card reveal glassmorphism">
+                    <div class="card-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Materiais Elétricos</h3>
+                    <p>Fios, cabos, componentes e acessórios completos para sua instalação elétrica.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="card reveal glassmorphism" style="transition-delay: 100ms;">
+                    <div class="card-icon">
+                        <i class="fas fa-faucet"></i>
+                    </div>
+                    <h3>Produtos Hidráulicos</h3>
+                    <p>Tubos, conexões e acabamentos duráveis para garantir uma rede segura.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="card reveal glassmorphism" style="transition-delay: 200ms;">
+                    <div class="card-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Iluminação</h3>
+                    <p>Luminárias, lâmpadas de LED e soluções decorativas para qualquer ambiente.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="card reveal glassmorphism" style="transition-delay: 300ms;">
+                    <div class="card-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Ferramentas e Construção</h3>
+                    <p>Ferramentas elétricas e manuais, além de itens para obra e reforma.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fecha Mês Section -->
+    <section id="fechames" class="section fechames-section" style="background: var(--primary); color: white;">
+        <div class="container" style="position: relative;">
+            <div class="fechames-content reveal">
+                <div class="fechames-text">
+                    <h2 style="color: white; margin-bottom: 0.5rem;">Mega Fecha Mês RR Multiloja</h2>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 1.2rem;">Condições imperdíveis de fim de mês para
+                        zerar o estoque!</p>
+                    <a href="#" class="btn-secondary open-contato-modal"
+                        style="margin-top: 1.5rem; border-color: white; color: white;">Falar com Vendedor</a>
+                </div>
+            </div>
+            <img src="img/mascote.png" alt="Mascote RR" class="mascote-fechames-img hide-on-mobile">
+        </div>
+    </section>
+
+    <!-- Últimas Atualizações (Instagram) -->
+    <section id="atualizacoes" class="section atualizacoes-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Últimas Atualizações</h2>
+                <p>Acompanhe nossas novidades, ofertas exclusivas e bastidores de produtos diretamente no nosso
+                    Instagram!</p>
+                <div style="margin-top: 2rem;">
+                    <a href="https://www.instagram.com/rrmultilojacianorte/" target="_blank" class="btn-primary"
+                        style="padding: 16px 36px; font-size: 1.15rem; background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);">
+                        <i class="fab fa-instagram" style="margin-right: 12px; font-size: 1.4rem;"></i> Fique por dentro
+                        no Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avaliações Section -->
+    <section id="avaliacoes" class="section avaliacoes-section" style="background-color: var(--bg-color);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>O Que Nossos Clientes Dizem</h2>
+                <p>Nossa nota é 4.8 na região, veja o porquê.</p>
+                <button class="btn-primary" id="openReviewBtn"
+                    style="margin-top: 1.5rem; padding: 12px 28px; font-size: 1rem;">
+                    Deixar Avaliação
+                </button>
+            </div>
+            <div class="grid cards-grid">
+                <div class="card reveal glassmorphism-dark" style="color: white; background: var(--secondary);">
+                    <div class="stars" style="color: #fca311; margin-bottom: 1rem; font-size: 1.2rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p style="color: rgba(255,255,255,0.8); font-style: italic;">"Excelente atendimento e variedade de
+                        produtos. Encontrei tudo que precisava para minha obra."</p>
+                    <h4 style="margin-top: 1rem; color: var(--primary-light);">João Carlos</h4>
+                </div>
+                <div class="card reveal glassmorphism-dark"
+                    style="color: white; background: var(--secondary); transition-delay: 100ms;">
+                    <div class="stars" style="color: #fca311; margin-bottom: 1rem; font-size: 1.2rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p style="color: rgba(255,255,255,0.8); font-style: italic;">"Preços muito bons e entrega rápida.
+                        Recomendo muito a equipe de vendas."</p>
+                    <h4 style="margin-top: 1rem; color: var(--primary-light);">Maria Almeida</h4>
+                </div>
+                <div class="card reveal glassmorphism-dark"
+                    style="color: white; background: var(--secondary); transition-delay: 200ms;">
+                    <div class="stars" style="color: #fca311; margin-bottom: 1rem; font-size: 1.2rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p style="color: rgba(255,255,255,0.8); font-style: italic;">"Os melhores materiais elétricos da
+                        cidade! O vendedor Jean me ajudou muito no meu projeto."</p>
+                    <h4 style="margin-top: 1rem; color: var(--primary-light);">Carlos Mendes</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipe Section (Contato) -->
+    <section id="contato" class="section contato-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Fale com Nossa Equipe</h2>
+                <p>Estamos prontos para atender você com as melhores soluções e orçamentos.</p>
+            </div>
+            <!-- The equipe-grid content was moved to the modal -->
+        </div>
+    </section>
+
+    <!-- Modal Contato -->
+    <div id="contatoModal" class="modal">
+        <div class="modal-content glassmorphism">
+            <span class="close-modal">&times;</span>
+            <div class="section-header" style="margin-bottom: 1.5rem;">
+                <h2 style="color: var(--secondary);">Fale com Nossa Equipe</h2>
+                <p>Selecione o setor ou vendedor desejado:</p>
+            </div>
+
+            <div class="equipe-list">
+                <!-- Vendedor Jean -->
+                <a href="https://wa.me/554436316677?text=Olá Jean, gostaria de fazer um orçamento." target="_blank"
+                    class="equipe-card glassmorphism-dark">
+                    <div class="avatar-circle" style="overflow: hidden; padding: 0; background: none;"><img
+                            src="img/jean.png" alt="Jean" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                    <div class="equipe-info">
+                        <h4>Vendedor Jean</h4>
+                        <span>Atendimento Especializado</span>
+                    </div>
+                    <i class="fab fa-whatsapp whatsapp-icon"></i>
+                </a>
+
+                <!-- Vendedor Eduardo -->
+                <a href="https://wa.me/554436316677?text=Olá Eduardo, gostaria de fazer um orçamento." target="_blank"
+                    class="equipe-card glassmorphism-dark">
+                    <div class="avatar-circle" style="overflow: hidden; padding: 0; background: none;"><img
+                            src="img/eduardo.png" alt="Eduardo" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="equipe-info">
+                        <h4>Vendedor Eduardo</h4>
+                        <span>Atendimento Especializado</span>
+                    </div>
+                    <i class="fab fa-whatsapp whatsapp-icon"></i>
+                </a>
+
+                <!-- Compras Thiago -->
+                <a href="https://wa.me/554436316677?text=Olá Thiago, gostaria de falar sobre compras." target="_blank"
+                    class="equipe-card glassmorphism-dark">
+                    <div class="avatar-circle" style="overflow: hidden; padding: 0; background: none;"><img
+                            src="img/thiago.png" alt="Thiago" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="equipe-info">
+                        <h4>Compras Thiago</h4>
+                        <span>Setor de Compras</span>
+                    </div>
+                    <i class="fab fa-whatsapp whatsapp-icon"></i>
+                </a>
+
+                <!-- Financeiro -->
+                <a href="https://wa.me/554436316677?text=Olá, gostaria de falar com o Financeiro." target="_blank"
+                    class="equipe-card glassmorphism-dark">
+                    <div class="avatar-circle" style="overflow: hidden; padding: 0; background: none;"><img
+                            src="img/financeiro.png" alt="Financeiro"
+                            style="width: 100%; height: 100%; object-fit: cover;"></div>
+                    <div class="equipe-info">
+                        <h4>Financeiro</h4>
+                        <span>Administrativo</span>
+                    </div>
+                    <i class="fab fa-whatsapp whatsapp-icon"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Avaliação -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content glassmorphism" style="max-width: 500px;">
+            <span class="close-modal close-review-modal">&times;</span>
+            <div class="section-header" style="margin-bottom: 1.5rem;">
+                <h2 style="color: var(--secondary);">Sua Opinião Importa</h2>
+                <p>Como foi sua experiência com a RR Multiloja?</p>
+            </div>
+
+            <form class="review-form" id="reviewForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">Nome</label>
+                        <input type="text" id="firstName" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Sobrenome</label>
+                        <input type="text" id="lastName" placeholder="Seu sobrenome" required>
+                    </div>
+                </div>
+
+                <div class="form-group rating-group">
+                    <label>Sua Nota</label>
+                    <div class="star-rating" id="starRating">
+                        <i class="fas fa-star" data-rating="1"></i>
+                        <i class="fas fa-star" data-rating="2"></i>
+                        <i class="fas fa-star" data-rating="3"></i>
+                        <i class="fas fa-star" data-rating="4"></i>
+                        <i class="fas fa-star" data-rating="5"></i>
+                    </div>
+                    <input type="hidden" id="ratingValue" value="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reviewMessage">Mensagem</label>
+                    <textarea id="reviewMessage" rows="4"
+                        placeholder="Conte-nos o que achou dos nossos produtos e atendimento..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary" style="width: 100%;">Enviar Avaliação</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Pré-cadastro do Parceiro -->
+    <div id="parceiroModal" class="modal">
+        <div class="modal-content glassmorphism" style="max-width: 650px; padding: 2.5rem 3rem;">
+            <span class="close-modal close-parceiro-modal">&times;</span>
+
+            <div class="text-center"
+                style="margin-bottom: 2rem; display: flex; flex-direction: column; align-items: center;">
+                <img src="img/logo.png" alt="RR Multiloja Logo" style="height: 60px; margin-bottom: 1rem;">
+                <h2 style="color: var(--secondary); font-size: 2rem; margin-bottom: 0.5rem; text-align: center;">
+                    Pré-cadastro do Parceiro</h2>
+                <p style="color: var(--text-muted); font-size: 1.1rem; text-align: center;">Junte-se ao nosso time de
+                    eletricistas parceiros e alcance mais clientes.</p>
+            </div>
+
+            <form class="review-form" id="parceiroForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="parceiroNome" style="color: var(--secondary); font-weight: 700;"><i
+                                class="fas fa-user" style="color: var(--primary); margin-right: 5px;"></i> NOME</label>
+                        <input type="text" id="parceiroNome" placeholder="Seu nome" required
+                            style="padding: 14px 20px;">
+                    </div>
+                    <div class="form-group">
+                        <label for="parceiroSobrenome" style="color: var(--secondary); font-weight: 700;"><i
+                                class="far fa-user" style="color: var(--primary); margin-right: 5px;"></i>
+                            SOBRENOME</label>
+                        <input type="text" id="parceiroSobrenome" placeholder="Seu sobrenome" required
+                            style="padding: 14px 20px;">
+                    </div>
+                </div>
+
+                <div class="form-group" style="margin-top: 1rem;">
+                    <label for="parceiroArea"
+                        style="color: var(--secondary); font-weight: 700; margin-bottom: 0.5rem;"><i
+                            class="fas fa-tools" style="color: var(--primary); margin-right: 5px;"></i> EM QUAL ÁREA
+                        VOCÊ ATUA?</label>
+                    <input type="text" id="parceiroArea" placeholder="Ex: Instalações residenciais, industriais..."
+                        required style="padding: 14px 20px;">
+                </div>
+
+                <button type="submit" class="btn-primary"
+                    style="width: 100%; margin-top: 1rem; font-size: 1.15rem; padding: 18px; display: flex; justify-content: center; align-items: center; border-radius: 12px; box-shadow: 0 10px 25px rgba(13, 110, 253, 0.4);">
+                    Continuar <i class="fas fa-arrow-right" style="margin-left: 10px;"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Location & Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-info reveal">
+                <img src="img/logo.png" alt="RR Multiloja Logo" class="footer-logo">
+                <p>Avaliados com 4.8 na região!</p>
+                <div class="social-links" style="margin-bottom: 1.5rem;">
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <!-- Rede Liga Button -->
+                <a href="http://www.redeliga.com.br" target="_blank" rel="noopener noreferrer" class="btn-secondary"
+                    style="display: inline-flex; align-items: center; gap: 0.8rem; padding: 8px 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); text-decoration: none; color: var(--white); font-weight: 600; font-size: 0.95rem; text-transform: none; letter-spacing: normal;">
+                    Essa é uma loja associada à
+                    <img src="img/redeliga.png" alt="Rede Liga" style="height: 35px; object-fit: contain;">
+                </a>
+            </div>
+
+            <div class="footer-contact reveal" style="transition-delay: 100ms;">
+                <h4>Contato</h4>
+                <ul>
+                    <li>+55 44 3631-6677</li>
+                    <li>contato@rrmultiloja.com.br</li>
+                </ul>
+            </div>
+
+            <div class="footer-location reveal" style="transition-delay: 200ms;">
+                <h4>Localização</h4>
+                <p style="margin-bottom: 0.5rem; font-size: 0.95rem;">
+                    Avenida Goiás, 1390 – Zona 3<br>Cianorte, PR, 87209-052
+                </p>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.128710317585!2d-52.61026602334812!3d-23.778841478631165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f2b186bfa33215%3A0xea0300ee3de8c818!2sAv.%20Goi%C3%A1s%2C%201390%20-%20Zona%203%2C%20Cianorte%20-%20PR%2C%2087200-000!5e0!3m2!1spt-BR!2sbr!4v1714246835212!5m2!1spt-BR!2sbr"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 RR Multiloja. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK (Compat Version for simpler vanilla JS setup without bundlers) -->
+    <script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore-compat.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
